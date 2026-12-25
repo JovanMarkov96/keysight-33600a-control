@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Vendor manuals and software — copyrighted, do not commit
+*.pdf
+*.chm
+*.zip
+*.exe
+*.msi
+*.cab
+*.rar
+*.7z
+*.doc
+*.docx
